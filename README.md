@@ -105,7 +105,7 @@ Put photos in **`public/menu/`** and point `image` at them (`"/menu/jollof.jpg"`
 
 - JPG at 80% quality is plenty. Try to keep each file **under 300 KB**.
 - You don't need to resize further. `next/image` serves small AVIF/WebP versions to phones automatically, and loads menu photos lazily as you scroll.
-- **Still seeing an old photo locally after replacing a file with the same name?** Delete `.next/cache/images` and restart. Next.js caches optimised images by filename. Fresh deploys aren't affected.
+- **Still seeing an old photo locally after replacing a file with the same name?** Delete `.next/cache/images` (for `npm start`) and `.next/dev/cache/images` (for `npm run dev`), then hard-refresh the browser (Ctrl+Shift+R). Next.js caches optimised images by filename. Fresh deploys aren't affected.
 - `npm run placeholders` draws stand-in images for any dish that has no photo yet. It never overwrites existing files unless you run `npm run placeholders -- --force`.
 
 ### 4. Check and deploy: 2 min
