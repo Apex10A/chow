@@ -33,6 +33,8 @@ export type Brand = {
   deliveryArea: string;
   /** Optional note on delivery fee / timing. Leave "" to hide. */
   deliveryNote: string;
+  /** How customers pay. Shown in "How to order" step 3. */
+  paymentNote: string;
   hours: OpeningHours[];
   /** Full profile URLs. Leave "" to hide an icon. */
   socials: {
@@ -83,6 +85,7 @@ export const brand: Brand = {
   mapUrl: "https://maps.google.com/?q=Herbert+Macaulay+Way+Yaba+Lagos",
   deliveryArea: "Yaba, Surulere, Ebute Metta and Akoka",
   deliveryNote: "Delivery fee depends on distance. We confirm it on WhatsApp before you pay.",
+  paymentNote: "We confirm your total and delivery fee, you pay by bank transfer, and your food is on its way.",
   hours: [
     { days: "Mon – Fri", time: "10am – 9pm" },
     { days: "Saturday", time: "11am – 10pm" },
