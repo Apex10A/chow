@@ -80,7 +80,7 @@ export const brand: Brand = {
   heroBadge: "Fresh daily · Yaba, Lagos",
   description:
     "Order smoky jollof, suya, asun and small chops from Ember & Pepper on WhatsApp. Fresh daily, delivered across Yaba, Surulere and Ebute Metta.",
-  whatsappNumber: "2348012345678",
+  whatsappNumber: "2348160862773",
   address: "14 Herbert Macaulay Way, Yaba, Lagos",
   mapUrl: "https://maps.google.com/?q=Herbert+Macaulay+Way+Yaba+Lagos",
   deliveryArea: "Yaba, Surulere, Ebute Metta and Akoka",
