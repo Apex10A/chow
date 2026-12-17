@@ -19,10 +19,29 @@ const body = Inter({
   display: "swap",
 });
 
+const title = `${brand.name} | Order on WhatsApp`;
+
+// The share image comes from src/app/opengraph-image.tsx automatically.
 export const metadata: Metadata = {
   metadataBase: new URL(brand.siteUrl),
-  title: `${brand.name} | Order on WhatsApp`,
+  title,
   description: brand.description,
+  applicationName: brand.name,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "en_NG",
+    url: "/",
+    siteName: brand.name,
+    title,
+    description: brand.description,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description: brand.description,
+  },
+  formatDetection: { telephone: false },
 };
 
 export const viewport: Viewport = {
@@ -42,10 +61,37 @@ const brandVars = {
   "--brand-muted": brand.colors.muted,
 } as CSSProperties;
 
+// Structured data so search engines understand this is a restaurant.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  name: brand.name,
+  description: brand.description,
+  url: brand.siteUrl,
+  image: `${brand.siteUrl}${brand.heroImage}`,
+  telephone: `+${brand.whatsappNumber.replace(/\D/g, "")}`,
+  address: { "@type": "PostalAddress", streetAddress: brand.address, addressCountry: "NG" },
+  servesCuisine: "Nigerian",
+  currenciesAccepted: "NGN",
+  sameAs: Object.values(brand.socials).filter(Boolean),
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en-NG" className={`${display.variable} ${body.variable} antialiased`} style={brandVars}>
-      <body className="min-h-dvh">{children}</body>
+      <body className="min-h-dvh">
+        <a
+          href="#menu"
+          className="sr-only z-50 rounded-full bg-ink px-5 py-3 font-semibold text-background focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+        >
+          Skip to menu
+        </a>
+        {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        />
+      </body>
     </html>
   );
 }
