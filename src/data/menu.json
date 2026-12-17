@@ -1,0 +1,147 @@
+{
+  "categories": [
+    {
+      "id": "rice-and-mains",
+      "name": "Rice & Mains",
+      "description": "Every plate comes with one protein.",
+      "items": [
+        {
+          "id": "party-jollof",
+          "name": "Smoky Party Jollof",
+          "description": "Firewood-style jollof with fried plantain and peppered chicken.",
+          "price": 4500,
+          "image": "/menu/party-jollof.jpg",
+          "imageAlt": "Smoky orange jollof rice with plantain and chicken",
+          "tag": "Bestseller"
+        },
+        {
+          "id": "fried-rice",
+          "name": "Nigerian Fried Rice",
+          "description": "Veggie-loaded fried rice, liver bits, coleslaw and turkey.",
+          "price": 5000,
+          "image": "/menu/fried-rice.jpg",
+          "imageAlt": "Golden fried rice with green peas, carrots and turkey"
+        },
+        {
+          "id": "ofada-ayamase",
+          "name": "Ofada & Ayamase",
+          "description": "Local rice with green pepper ayamase, assorted meat and boiled egg.",
+          "price": 5500,
+          "image": "/menu/ofada-ayamase.jpg",
+          "imageAlt": "Ofada rice in leaf with green ayamase sauce and assorted meat",
+          "tag": "Spicy"
+        },
+        {
+          "id": "beans-and-dodo",
+          "name": "Ewa Agoyin & Dodo",
+          "description": "Soft mashed beans, dark agoyin pepper sauce and sweet plantain.",
+          "price": 3000,
+          "image": "/menu/beans-and-dodo.jpg",
+          "imageAlt": "Mashed beans topped with dark pepper sauce beside fried plantain"
+        }
+      ]
+    },
+    {
+      "id": "soups-and-swallow",
+      "name": "Soups & Swallow",
+      "description": "Choose pounded yam, eba or amala on WhatsApp.",
+      "items": [
+        {
+          "id": "egusi",
+          "name": "Egusi & Pounded Yam",
+          "description": "Melon seed soup with spinach, stockfish and goat meat.",
+          "price": 5500,
+          "image": "/menu/egusi.jpg",
+          "imageAlt": "Egusi soup with goat meat beside a ball of pounded yam",
+          "tag": "Chef's pick"
+        },
+        {
+          "id": "efo-riro",
+          "name": "Efo Riro & Amala",
+          "description": "Rich vegetable soup with ponmo, beef and smoked fish.",
+          "price": 5000,
+          "image": "/menu/efo-riro.jpg",
+          "imageAlt": "Green efo riro vegetable soup with assorted meat and amala"
+        }
+      ]
+    },
+    {
+      "id": "grills",
+      "name": "Grills",
+      "description": "Grilled to order. Ready in about 20 minutes.",
+      "items": [
+        {
+          "id": "beef-suya",
+          "name": "Beef Suya (Wrap of 10)",
+          "description": "Thin-sliced beef in yaji spice with onions, tomato and cabbage.",
+          "price": 3500,
+          "image": "/menu/beef-suya.jpg",
+          "imageAlt": "Skewers of spiced beef suya with sliced onions and tomato",
+          "tag": "Bestseller"
+        },
+        {
+          "id": "asun",
+          "name": "Peppered Asun",
+          "description": "Smoked goat meat tossed in scotch bonnet and onions.",
+          "price": 4500,
+          "image": "/menu/asun.jpg",
+          "imageAlt": "Glossy peppered goat meat chunks with onions",
+          "tag": "Spicy"
+        },
+        {
+          "id": "grilled-chicken",
+          "name": "Grilled Chicken (Quarter)",
+          "description": "Marinated overnight, charred and brushed with pepper glaze.",
+          "price": 4000,
+          "image": "/menu/grilled-chicken.jpg",
+          "imageAlt": "Charred grilled chicken quarter with pepper glaze"
+        }
+      ]
+    },
+    {
+      "id": "small-chops",
+      "name": "Small Chops",
+      "items": [
+        {
+          "id": "small-chops-pack",
+          "name": "Small Chops Pack",
+          "description": "4 puff-puff, 2 samosa, 2 spring rolls and 2 chicken skewers.",
+          "price": 3500,
+          "image": "/menu/small-chops.jpg",
+          "imageAlt": "Box of puff-puff, samosas, spring rolls and chicken skewers",
+          "tag": "Party favourite"
+        },
+        {
+          "id": "meat-pie",
+          "name": "Meat Pie",
+          "description": "Buttery crust stuffed with minced beef, potato and carrot.",
+          "price": 1200,
+          "image": "/menu/meat-pie.jpg",
+          "imageAlt": "Golden crimped meat pie cut open to show the filling"
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": "Drinks",
+      "items": [
+        {
+          "id": "zobo",
+          "name": "Chilled Zobo (50cl)",
+          "description": "Hibiscus, ginger, pineapple and cloves. Lightly sweetened.",
+          "price": 1000,
+          "image": "/menu/zobo.jpg",
+          "imageAlt": "Bottle of deep red zobo drink with ice"
+        },
+        {
+          "id": "chapman",
+          "name": "Chapman",
+          "description": "The classic fizzy, fruity Nigerian mocktail with cucumber.",
+          "price": 1500,
+          "image": "/menu/chapman.jpg",
+          "imageAlt": "Tall glass of red chapman with cucumber and orange slices"
+        }
+      ]
+    }
+  ]
+}
