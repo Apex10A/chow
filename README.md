@@ -100,7 +100,7 @@ Put photos in **`public/menu/`** and point `image` at them (`"/menu/jollof.jpg"`
 | | Size | Shape |
 |---|---|---|
 | Menu items | ~1200 × 900 px | Landscape. Cards crop to 16:10, so keep the food centred |
-| Hero (`heroImage`) | ~1800 × 1200 px | Landscape. The bottom half sits under text, and a dark fade is added for you |
+| Hero (`heroImage`) | ~1800 × 1200 px | Landscape. Shown zoomed-in inside a tall arch, so pick a shot packed with food edge to edge, without a plate rim or empty table at the bottom |
 | Logo (optional) | 256 × 256 px | Square |
 
 - JPG at 80% quality is plenty. Try to keep each file **under 300 KB**.
@@ -126,7 +126,7 @@ Deploy to [Vercel](https://vercel.com/new) (import the repo, then click Deploy) 
 
 | Want to change… | Where |
 |---|---|
-| Fonts | `src/app/layout.tsx`: swap `Bricolage_Grotesque` / `Inter` for any `next/font/google` font. For the link-preview image, also replace `src/assets/fonts/*.ttf` with a TTF of the new heading font |
+| Fonts | `src/app/layout.tsx`: swap `Bricolage_Grotesque` (headings), `Instrument_Serif` (italic accent words) / `Inter` for any `next/font/google` font. For the link-preview image, also replace `src/assets/fonts/*.ttf` with a TTF of the new heading font |
 | Footer note ("Demo site…") | `src/components/Footer.tsx`. **Remove it for a real vendor using real photos** |
 | "How to order" steps | `src/components/HowToOrder.tsx` |
 | WhatsApp message wording | `src/lib/whatsapp.ts` (`orderMessage`) |
@@ -149,6 +149,8 @@ src/
 │  └─ icon.tsx, apple-icon.tsx
 ├─ components/
 │  ├─ Hero.tsx, HeroOrderButton.tsx
+│  ├─ hero/                 BrandName, HeroPhoto (arch + parallax), SpinningSticker,
+│  │                        FeaturedDish (first "Bestseller"), DishTicker
 │  ├─ Menu.tsx, CategoryNav.tsx, MenuSection.tsx, MenuItemCard.tsx, AddToOrder.tsx
 │  ├─ OrderBar.tsx          sticky "N items · ₦total · Order on WhatsApp"
 │  ├─ HowToOrder.tsx, FindUs.tsx, Footer.tsx
@@ -163,5 +165,6 @@ src/
 
 - **Cart.** It lives in the browser only and survives a page reload (sessionStorage). Items removed from the menu are dropped automatically.
 - **The order message** lists items in menu order, with quantity, line price and total marked "(plus delivery)", followed by blank *My name:* and *Delivery address:* lines for the customer to fill in.
-- **Speed.** The page is fully static. Only the hero photo loads up front; menu photos lazy-load. The hero text uses CSS animations, so it shows even before JavaScript arrives on slow data. Framer Motion is only used for the Add/stepper swap and the order bar.
+- **Featured dish** in the hero is the first item tagged `"Bestseller"` (or the first item on the menu).
+- **Speed.** The page is fully static. Only the hero photo loads up front; menu photos lazy-load. The hero text uses CSS animations, so it shows even before JavaScript arrives on slow data. Framer Motion is only used for the Add/stepper swap, the order bar and the hero photo parallax. The ticker, sticker and card reveals are pure CSS.
 - **Accessibility.** There's a skip link, labelled +/− buttons, and focus that follows the Add → stepper swap. Order changes are announced to screen readers, focus rings are visible, touch targets are at least 44 px, and `prefers-reduced-motion` is respected.
