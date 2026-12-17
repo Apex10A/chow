@@ -18,7 +18,7 @@ const steps = [
 export function HowToOrder() {
   return (
     <section id="how-to-order" aria-labelledby="how-title" className="relative isolate mt-20 overflow-hidden bg-ink text-background">
-      <div aria-hidden="true" className="grain pointer-events-none absolute inset-0 -z-10 opacity-[0.09] mix-blend-overlay" />
+      <div aria-hidden="true" className="grain pointer-events-none absolute inset-0 -z-10 opacity-[0.06]" />
       <div className="mx-auto max-w-5xl px-5 py-16 sm:px-8 sm:py-20">
         <p className="text-sm font-bold tracking-[0.18em] text-accent uppercase">Easy as 1, 2, 3</p>
         <h2 id="how-title" className="mt-1 text-4xl leading-none font-extrabold tracking-tight sm:text-5xl">

@@ -145,12 +145,12 @@ src/
 │  ├─ layout.tsx            fonts, metadata, brand colours → CSS variables, JSON-LD
 │  ├─ page.tsx              puts the sections in order
 │  ├─ globals.css           Tailwind theme tokens + base styles
+│  ├─ not-found.tsx         branded 404 ("This plate is empty")
 │  ├─ opengraph-image.tsx   link-preview image (built at deploy time)
 │  └─ icon.tsx, apple-icon.tsx
 ├─ components/
 │  ├─ Hero.tsx, HeroOrderButton.tsx
-│  ├─ hero/                 BrandName, HeroPhoto (arch + parallax), SpinningSticker,
-│  │                        FeaturedDish (first "Bestseller"), DishTicker
+│  ├─ hero/                 BrandName, HeroPhoto (arch + parallax), FeaturedDish (first "Bestseller")
 │  ├─ Menu.tsx, CategoryNav.tsx, MenuSection.tsx, MenuItemCard.tsx, AddToOrder.tsx
 │  ├─ OrderBar.tsx          sticky "N items · ₦total · Order on WhatsApp"
 │  ├─ HowToOrder.tsx, FindUs.tsx, Footer.tsx
@@ -166,5 +166,5 @@ src/
 - **Cart.** It lives in the browser only and survives a page reload (sessionStorage). Items removed from the menu are dropped automatically.
 - **The order message** lists items in menu order, with quantity, line price and total marked "(plus delivery)", followed by blank *My name:* and *Delivery address:* lines for the customer to fill in.
 - **Featured dish** in the hero is the first item tagged `"Bestseller"` (or the first item on the menu).
-- **Speed.** The page is fully static. Only the hero photo loads up front; menu photos lazy-load. The hero text uses CSS animations, so it shows even before JavaScript arrives on slow data. Framer Motion is only used for the Add/stepper swap, the order bar and the hero photo parallax. The ticker, sticker and card reveals are pure CSS.
-- **Accessibility.** There's a skip link, labelled +/− buttons, and focus that follows the Add → stepper swap. Order changes are announced to screen readers, focus rings are visible, touch targets are at least 44 px, and `prefers-reduced-motion` is respected.
+- **Speed.** The page is fully static. Only the hero photo loads up front; menu photos lazy-load. The hero text uses CSS animations, so it shows even before JavaScript arrives on slow data. Framer Motion is only used for the Add/stepper swap and the order bar. The hero photo parallax and card reveals are CSS scroll-driven animations, which run off the main thread, so scrolling stays smooth even on cheap phones.
+- **Accessibility.** There's a skip-to-content link, labelled +/− buttons, and focus that follows the Add → stepper swap. Order changes are announced to screen readers, focus rings are visible, touch targets are at least 44 px, and `prefers-reduced-motion` is respected.

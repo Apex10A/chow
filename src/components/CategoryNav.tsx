@@ -35,7 +35,7 @@ export function CategoryNav({ categories }: { categories: Pick<MenuCategory, "id
   }, [active]);
 
   return (
-    <nav aria-label="Menu categories" className="sticky top-0 z-30 border-b border-black/5 bg-background/95 backdrop-blur">
+    <nav aria-label="Menu categories" className="sticky top-0 z-30 border-b border-black/5 bg-background">
       <ul ref={listRef} className="no-scrollbar mx-auto flex max-w-5xl gap-2 overflow-x-auto px-5 py-3 sm:px-8">
         {categories.map((c) => {
           const isActive = c.id === active;

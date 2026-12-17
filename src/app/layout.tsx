@@ -90,10 +90,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en-NG" className={`${display.variable} ${serif.variable} ${body.variable} antialiased`} style={brandVars}>
       <body className="min-h-dvh">
         <a
-          href="#menu"
+          href="#main"
           className="sr-only z-50 rounded-full bg-ink px-5 py-3 font-semibold text-background focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
         >
-          Skip to menu
+          Skip to content
         </a>
         {children}
         <script
