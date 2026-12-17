@@ -16,8 +16,10 @@ export function HeroPhoto() {
           fill
           preload
           fetchPriority="high"
-          quality={60}
-          sizes="(min-width: 1024px) 480px, 92vw"
+          quality={75}
+          // A wide photo filling a tall arch, then zoomed 1.4×, is drawn ~3× wider than the frame.
+          // Tell the browser that, or it downloads a small version and stretches it (blurry).
+          sizes="(min-width: 1024px) 1400px, 270vw"
           className="origin-[50%_15%] scale-[1.4] object-cover"
         />
       </div>
