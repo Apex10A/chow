@@ -35,7 +35,7 @@ export function FindUs() {
     <section id="find-us" aria-labelledby="find-title" className="mx-auto max-w-5xl px-5 py-16 sm:px-8 sm:py-20">
       <p className="text-sm font-bold tracking-[0.18em] text-primary uppercase">Come through</p>
       <h2 id="find-title" className="mt-1 text-4xl leading-none font-extrabold tracking-tight sm:text-5xl">
-        Find us
+        Find <em className="font-serif font-normal text-primary">us</em>
       </h2>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-2">

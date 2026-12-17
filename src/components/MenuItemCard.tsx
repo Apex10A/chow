@@ -7,15 +7,15 @@ export function MenuItemCard({ item }: { item: MenuItem }) {
   const soldOut = item.available === false;
 
   return (
-    <article className="flex flex-col overflow-hidden rounded-3xl bg-surface shadow-[0_2px_0_rgba(0,0,0,0.04),0_12px_32px_-12px_rgba(60,20,0,0.25)]">
-      <div className="relative aspect-[16/10] bg-black/10">
+    <article className="reveal group flex flex-col overflow-hidden rounded-3xl bg-surface shadow-[0_2px_0_rgba(0,0,0,0.04),0_12px_32px_-12px_rgba(60,20,0,0.25)] transition-[translate,box-shadow] duration-300 hover:shadow-[0_2px_0_rgba(0,0,0,0.04),0_24px_44px_-14px_rgba(60,20,0,0.35)] motion-safe:hover:-translate-y-1">
+      <div className="relative aspect-[16/10] overflow-hidden bg-black/10">
         <Image
           src={item.image}
           alt={item.imageAlt ?? item.name}
           fill
           quality={60}
           sizes="(min-width: 1024px) 330px, (min-width: 640px) 50vw, 100vw"
-          className={`object-cover ${soldOut ? "grayscale" : ""}`}
+          className={`object-cover transition-transform duration-500 ease-out motion-safe:group-hover:scale-105 ${soldOut ? "grayscale" : ""}`}
         />
         {item.tag && (
           <span className="absolute top-3 left-3 -rotate-2 rounded-md bg-accent px-2.5 py-1 text-xs font-extrabold tracking-wide text-on-accent uppercase shadow">

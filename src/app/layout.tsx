@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { CSSProperties } from "react";
-import { Bricolage_Grotesque, Inter } from "next/font/google";
+import { Bricolage_Grotesque, Instrument_Serif, Inter } from "next/font/google";
 import { brand } from "@/config/brand";
 import "./globals.css";
 
@@ -9,6 +9,15 @@ const display = Bricolage_Grotesque({
   variable: "--font-brand-display",
   subsets: ["latin"],
   weight: ["600", "800"],
+  display: "swap",
+});
+
+// Accent: italic serif for single words (and the "&" in the name). Gives the editorial, printed-menu feel.
+const serif = Instrument_Serif({
+  variable: "--font-brand-serif",
+  subsets: ["latin"],
+  weight: "400",
+  style: ["italic"],
   display: "swap",
 });
 
@@ -78,7 +87,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-NG" className={`${display.variable} ${body.variable} antialiased`} style={brandVars}>
+    <html lang="en-NG" className={`${display.variable} ${serif.variable} ${body.variable} antialiased`} style={brandVars}>
       <body className="min-h-dvh">
         <a
           href="#menu"

@@ -16,7 +16,7 @@ export type Brand = {
   name: string;
   /** One short line under the name. */
   tagline: string;
-  /** Small sticker above the name in the hero. Leave "" to hide. */
+  /** Short line above the name in the hero, e.g. where and when. Leave "" to hide. */
   heroBadge: string;
   /** Used for the page description and link previews. Keep it under ~155 characters. */
   description: string;
