@@ -72,7 +72,7 @@ export function AddToOrder({ id, name, available = true }: { id: string; name: s
           >
             <MinusIcon size={18} />
           </button>
-          <span className="w-8 text-center font-bold tabular-nums" aria-live="polite">
+          <span className="w-8 text-center font-bold tabular-nums">
             {qty}
           </span>
           <button
