@@ -1,4 +1,5 @@
 import { FindUs } from "@/components/FindUs";
+import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { HowToOrder } from "@/components/HowToOrder";
 import { Menu } from "@/components/Menu";
@@ -13,6 +14,7 @@ export default function Home() {
         <HowToOrder />
         <FindUs />
       </main>
+      <Footer />
       <OrderBar />
     </>
   );
