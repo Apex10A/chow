@@ -1,14 +1,17 @@
 /**
  * Generates stylised placeholder food photos into /public/menu.
- * Run: npm run placeholders
+ * Run: npm run placeholders            (only fills in missing images)
+ *      npm run placeholders -- --force (overwrites every image, including real photos!)
  * Replace the generated .jpg files with real photos for each vendor (same filenames,
  * or update the paths in src/data/menu.json).
  */
 import sharp from "sharp";
 import { mkdir } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import { join } from "node:path";
 
 const OUT = join(process.cwd(), "public", "menu");
+const FORCE = process.argv.includes("--force");
 
 // Seeded RNG so placeholders are identical on every run.
 function rng(seed) {
@@ -103,6 +106,10 @@ function drinkSvg(w, h, d, seed) {
 
 async function render(name, svg) {
   const file = join(OUT, `${name}.jpg`);
+  if (existsSync(file) && !FORCE) {
+    console.log("skip (exists)", file);
+    return;
+  }
   await sharp(Buffer.from(svg)).jpeg({ quality: 78, mozjpeg: true }).toFile(file);
   console.log("wrote", file);
 }
