@@ -29,8 +29,8 @@ Open **`src/config/brand.ts`** and replace the values in `export const brand = {
 
 | Field | What to put | Example |
 |---|---|---|
-| `name` | Business name | `"Mama Tee's Kitchen"` |
-| `tagline` | One short line under the name | `"Smoky party jollof…"` |
+| `name` | Business name. An `&` is styled in the serif accent font | `"Ember & Pepper"` |
+| `tagline` | One short line under the name | `"Fire-kissed jollof…"` |
 | `heroBadge` | Small sticker in the hero (`""` hides it) | `"Fresh daily · Yaba, Lagos"` |
 | `description` | Google / link-preview text, under ~155 characters | |
 | `whatsappNumber` | **Digits only, country code, no `+`, no leading 0** | `0801 234 5678` → `"2348012345678"` |

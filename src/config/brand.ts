@@ -75,11 +75,11 @@ export type Brand = {
 };
 
 export const brand: Brand = {
-  name: "Mama Tee's Kitchen",
-  tagline: "Smoky party jollof, peppered grills and proper Lagos small chops.",
+  name: "Ember & Pepper",
+  tagline: "Fire-kissed jollof, suya and soul food from Lagos.",
   heroBadge: "Fresh daily · Yaba, Lagos",
   description:
-    "Order smoky jollof, suya, asun and small chops from Mama Tee's Kitchen on WhatsApp. Fresh daily, delivered across Yaba, Surulere and Ebute Metta.",
+    "Order smoky jollof, suya, asun and small chops from Ember & Pepper on WhatsApp. Fresh daily, delivered across Yaba, Surulere and Ebute Metta.",
   whatsappNumber: "2348012345678",
   address: "14 Herbert Macaulay Way, Yaba, Lagos",
   mapUrl: "https://maps.google.com/?q=Herbert+Macaulay+Way+Yaba+Lagos",

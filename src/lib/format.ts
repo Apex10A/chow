@@ -14,12 +14,12 @@ export function pluralize(count: number, one: string, many = `${one}s`): string 
   return `${count} ${count === 1 ? one : many}`;
 }
 
-/** "Mama Tee's Kitchen" → "MT" */
+/** "Mama Tee's Kitchen" → "MT", "Ember & Pepper" → "EP" */
 export function brandInitials(name: string): string {
   return name
     .replace(/['’]s\b/g, "")
     .split(/\s+/)
-    .filter(Boolean)
+    .filter((w) => /^\p{L}/u.test(w))
     .slice(0, 2)
     .map((w) => w[0]!.toUpperCase())
     .join("");
