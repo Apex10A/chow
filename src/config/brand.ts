@@ -16,6 +16,8 @@ export type Brand = {
   name: string;
   /** One short line under the name. */
   tagline: string;
+  /** Small sticker above the name in the hero. Leave "" to hide. */
+  heroBadge: string;
   /** Used for the page description and link previews. Keep it under ~155 characters. */
   description: string;
   /**
@@ -73,6 +75,7 @@ export type Brand = {
 export const brand: Brand = {
   name: "Mama Tee's Kitchen",
   tagline: "Smoky party jollof, peppered grills and proper Lagos small chops.",
+  heroBadge: "Fresh daily · Yaba, Lagos",
   description:
     "Order smoky jollof, suya, asun and small chops from Mama Tee's Kitchen on WhatsApp. Fresh daily, delivered across Yaba, Surulere and Ebute Metta.",
   whatsappNumber: "2348012345678",

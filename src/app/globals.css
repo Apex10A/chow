@@ -13,11 +13,35 @@
   --color-surface: var(--brand-surface);
   --color-ink: var(--brand-ink);
   --color-muted: var(--brand-muted);
-  --color-whatsapp: #1fa855;
-  --color-whatsapp-dark: #128c3e;
+  --color-whatsapp: #0f7a36; /* darker than the logo green so white text passes WCAG AA */
+  --color-whatsapp-dark: #0b6630;
 
   --font-display: var(--font-brand-display);
   --font-sans: var(--font-brand-body);
+
+  /* CSS-only entrance animation: runs without waiting for JavaScript. */
+  --animate-rise: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-zoom: zoom 1.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes zoom {
+    from {
+      transform: scale(1.08);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
 }
 
 @layer base {
